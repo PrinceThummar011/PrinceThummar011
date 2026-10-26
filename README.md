@@ -38,10 +38,10 @@ Focus     →  LLM-powered tools · RAG Pipelines · MCP Servers · AI Analytics
 <!--OSS-START-->
 <div align="center">
 
-<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011&type=pullrequests"><img src="https://img.shields.io/badge/TOTAL_PRs-56-378ADD?style=for-the-badge&logo=github&logoColor=white" alt="Total PRs" /></a>
-<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/MERGED-32-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Merged" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011&type=pullrequests"><img src="https://img.shields.io/badge/TOTAL_PRs-59-378ADD?style=for-the-badge&logo=github&logoColor=white" alt="Total PRs" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/MERGED-34-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Merged" /></a>
 <a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/OPEN-8-f0ad4e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open" /></a>
-<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aclosed+is%3Aunmerged&type=pullrequests"><img src="https://img.shields.io/badge/CLOSED-16-d73a4a?style=for-the-badge&logo=github&logoColor=white" alt="Closed" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aclosed+is%3Aunmerged&type=pullrequests"><img src="https://img.shields.io/badge/CLOSED-17-d73a4a?style=for-the-badge&logo=github&logoColor=white" alt="Closed" /></a>
 <a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011&type=pullrequests"><img src="https://img.shields.io/badge/REPOS-19-8957e5?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Repos" /></a>
 
 
@@ -54,8 +54,8 @@ Focus     →  LLM-powered tools · RAG Pipelines · MCP Servers · AI Analytics
 <a href="https://github.com/OpenAgentHQ"><img src="https://github.com/OpenAgentHQ.png?size=96" width="48" height="48" alt="OpenAgentHQ" title="OpenAgentHQ" /></a>&nbsp;
 <a href="https://github.com/langchain-ai"><img src="https://github.com/langchain-ai.png?size=96" width="48" height="48" alt="langchain-ai" title="langchain-ai" /></a>&nbsp;
 <a href="https://github.com/kyegomez"><img src="https://github.com/kyegomez.png?size=96" width="48" height="48" alt="kyegomez" title="kyegomez" /></a>&nbsp;
+<a href="https://github.com/cheaper-inference"><img src="https://github.com/cheaper-inference.png?size=96" width="48" height="48" alt="cheaper-inference" title="cheaper-inference" /></a>&nbsp;
 <a href="https://github.com/anshaneja5"><img src="https://github.com/anshaneja5.png?size=96" width="48" height="48" alt="anshaneja5" title="anshaneja5" /></a>&nbsp;
-<a href="https://github.com/diegosouzapw"><img src="https://github.com/diegosouzapw.png?size=96" width="48" height="48" alt="diegosouzapw" title="diegosouzapw" /></a>&nbsp;
 <a href="https://github.com/Tracer-Cloud"><img src="https://github.com/Tracer-Cloud.png?size=96" width="48" height="48" alt="Tracer-Cloud" title="Tracer-Cloud" /></a>&nbsp;
 <a href="https://github.com/odysseus-dev"><img src="https://github.com/odysseus-dev.png?size=96" width="48" height="48" alt="odysseus-dev" title="odysseus-dev" /></a>&nbsp;
 <a href="https://github.com/traceroot-ai"><img src="https://github.com/traceroot-ai.png?size=96" width="48" height="48" alt="traceroot-ai" title="traceroot-ai" /></a>&nbsp;
