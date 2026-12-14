@@ -40,8 +40,8 @@ Focus     →  LLM-powered tools · RAG Pipelines · MCP Servers · AI Analytics
 
 <a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011&type=pullrequests"><img src="https://img.shields.io/badge/TOTAL_PRs-59-378ADD?style=for-the-badge&logo=github&logoColor=white" alt="Total PRs" /></a>
 <a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/MERGED-37-2ea44f?style=for-the-badge&logo=git&logoColor=white" alt="Merged" /></a>
-<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/OPEN-5-f0ad4e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open" /></a>
-<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aclosed+is%3Aunmerged&type=pullrequests"><img src="https://img.shields.io/badge/CLOSED-17-d73a4a?style=for-the-badge&logo=github&logoColor=white" alt="Closed" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/OPEN-6-f0ad4e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Open" /></a>
+<a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011+is%3Aclosed+is%3Aunmerged&type=pullrequests"><img src="https://img.shields.io/badge/CLOSED-16-d73a4a?style=for-the-badge&logo=github&logoColor=white" alt="Closed" /></a>
 <a href="https://github.com/search?q=is%3Apr+author%3APrinceThummar011+-user%3APrinceThummar011&type=pullrequests"><img src="https://img.shields.io/badge/REPOS-19-8957e5?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Repos" /></a>
 
 
